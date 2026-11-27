@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #283618;
+      font-family: "Open Sans", sans-serif;
+}
+
+.container {
+    width: 600px;
+    max-width: 90%;
+    height: 1000px;             /* increased from 700px */
+    background-color: #606c38;
+    margin: 50px auto;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.nav-bar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: #241623;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+.container p {
+    padding: 0 30px;           /* keeps the text away from the container edges */
+    margin-top: 20px;
+    color: #241623;
+}
+
+.container img {
+    display: block;            /* lets margin auto center the image */
+    width: 85%;                /* wide, but not touching the container edges */
+    height: 200px;             /* the "length" of the image, adjust as needed */
+    object-fit: cover;         /* crops to fit without stretching */
+    margin: 20px auto 0;       /* 20px gap below the p, centered horizontally */
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   /* two columns = two images per row */
+    gap: 15px;                        /* space between images */
+    padding: 20px 30px;               /* space from the container edges */
+}
+
+.gallery img {
+    width: 100%;                      /* fills its column */
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
